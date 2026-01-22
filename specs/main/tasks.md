@@ -65,20 +65,20 @@ references:
 
 ## Scripts and Documentation
 
-- [ ] 20. Create newmac.sh setup script
-  - [ ] 20.1. Include Homebrew installation
-  - [ ] 20.2. Include SSH/Screen Sharing enablement
-  - [ ] 20.3. Include AnyDesk installation via brew
+- [x] 20. Create newmac.sh setup script
+  - [x] 20.1. Include Homebrew installation
+  - [x] 20.2. Include SSH/Screen Sharing enablement
+  - [x] 20.3. Include AnyDesk installation via brew
 
-- [ ] 21. Create Windows backup script (PowerShell)
-  - [ ] 21.1. Export Outlook PST programmatically
-  - [ ] 21.2. Consolidate OneDrive, Desktop, Documents to export folder
-  - [ ] 21.3. Create Windows share automatically
+- [x] 21. Create Windows backup script (PowerShell)
+  - [x] 21.1. Export Outlook PST programmatically
+  - [x] 21.2. Consolidate OneDrive, Desktop, Documents to export folder
+  - [x] 21.3. Create Windows share automatically
 
-- [ ] 22. Create Mac file transfer script
+- [x] 22. Create Mac file transfer script
 
-- [ ] 23. Host scripts on GitHub with raw download links
-  - [ ] 23.1. Provide wget/curl one-liner for script execution
-  - [ ] 23.2. Document GitHub raw URL format
+- [x] 23. Host scripts on GitHub with raw download links
+  - [x] 23.1. Provide wget/curl one-liner for script execution
+  - [x] 23.2. Document GitHub raw URL format
 
-- [ ] 24. Create comprehensive step-by-step markdown guide
+- [x] 24. Create comprehensive step-by-step markdown guide

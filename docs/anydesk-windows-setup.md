@@ -79,4 +79,10 @@ irm https://download.anydesk.com/AnyDesk.exe -OutFile $env:TEMP\AnyDesk.exe; & $
 
 ## For Mac Support Person
 
-See the [Mac to Windows Connection Guide](anydesk-mac-to-windows.md) for instructions on connecting from your Mac.
+To connect from your Mac:
+
+1. Install AnyDesk: `brew install --cask anydesk`
+2. Open AnyDesk
+3. Enter the Windows user's 9-digit AnyDesk address
+4. Click **Connect**
+5. Wait for the Windows user to accept the connection

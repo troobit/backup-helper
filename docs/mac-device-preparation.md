@@ -179,13 +179,13 @@ The project includes `new-mac.sh` which installs Homebrew and essential tools:
 
 ```bash
 # Download and run the setup script
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/backup-helper/main/new-mac.sh | bash
+curl -fsSL https://raw.githubusercontent.com/rtobrien/backup-helper/main/new-mac.sh | bash
 ```
 
 Or download first, review, then run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/backup-helper/main/new-mac.sh -o new-mac.sh
+curl -fsSL https://raw.githubusercontent.com/rtobrien/backup-helper/main/new-mac.sh -o new-mac.sh
 chmod +x new-mac.sh
 ./new-mac.sh
 ```
