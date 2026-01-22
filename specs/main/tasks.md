@@ -6,9 +6,9 @@ references:
 
 ## Remote Access Setup
 
-- [ ] 1. Create AnyDesk installation script for PowerShell if possible
-  - [ ] 1.1. Write download instructions (anydesk.com/download)
-  - [ ] 1.2. Show user how to install
+- [x] 1. Create AnyDesk installation script for PowerShell if possible
+  - [x] 1.1. Write download instructions (anydesk.com/download)
+  - [x] 1.2. Show user how to install
 
 ## Microsoft 365 Data Export
 
