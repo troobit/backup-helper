@@ -50,18 +50,18 @@ references:
 
 ## Network File Transfer
 
-- [ ] 15. Enable Windows file sharing (SMB) for export folder
-  - [ ] 15.1. Document Windows share setup (right-click > Properties > Sharing)
-  - [ ] 15.2. Document finding Windows IP address
+- [x] 15. Enable Windows file sharing (SMB) for export folder
+  - [x] 15.1. Document Windows share setup (right-click > Properties > Sharing)
+  - [x] 15.2. Document finding Windows IP address
 
-- [ ] 16. Create shared folder on Windows with all exported data
+- [x] 16. Create shared folder on Windows with all exported data
 
-- [ ] 17. Mount Windows SMB share from Mac
-  - [ ] 17.1. Create script for Mac SMB mount (mount_smbfs or Finder)
+- [x] 17. Mount Windows SMB share from Mac
+  - [x] 17.1. Create script for Mac SMB mount (mount_smbfs or Finder)
 
-- [ ] 18. Copy files from Windows share to Mac local storage
+- [x] 18. Copy files from Windows share to Mac local storage
 
-- [ ] 19. Verify file integrity after transfer
+- [x] 19. Verify file integrity after transfer
 
 ## Scripts and Documentation
 
