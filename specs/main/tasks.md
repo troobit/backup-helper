@@ -12,27 +12,27 @@ references:
 
 ## Microsoft 365 Data Export
 
-- [ ] 2. Export Outlook email history to PST file
-  - [ ] 2.1. Document Classic Outlook PST export (File > Export)
-  - [ ] 2.2. Document disabling Cached Exchange Mode for full history
-  - [ ] 2.3. Include calendar export in PST
+- [x] 2. Export Outlook email history to PST file
+  - [x] 2.1. Document Classic Outlook PST export (File > Export)
+  - [x] 2.2. Document disabling Cached Exchange Mode for full history
+  - [x] 2.3. Include calendar export in PST
 
-- [ ] 3. Export Teams chat history for audit
-  - [ ] 3.1. Define exactly what permissions needed (Purview etc) to collect data. Work assuming you can collect as much as is possible
-  - [ ] 3.2. Document Microsoft Purview eDiscovery export (admin method)
-  - [ ] 3.3. Document Content Search for 1:1 and group chats
-  - [ ] 3.4. Note: Teams Chat Exporter browser extension as fallback
+- [x] 3. Export Teams chat history for audit
+  - [x] 3.1. Define exactly what permissions needed (Purview etc) to collect data. Work assuming you can collect as much as is possible
+  - [x] 3.2. Document Microsoft Purview eDiscovery export (admin method)
+  - [x] 3.3. Document Content Search for 1:1 and group chats
+  - [x] 3.4. Note: Teams Chat Exporter browser extension as fallback
 
-- [ ] 4. Export Teams channels data (if applicable)
+- [x] 4. Export Teams channels data (if applicable)
 
-- [ ] 5. Download all OneDrive files to local folder
-  - [ ] 5.1. Document OneDrive sync client 'Download all files' method
+- [x] 5. Download all OneDrive files to local folder
+  - [x] 5.1. Document OneDrive sync client 'Download all files' method
 
-- [ ] 6. Export shared files and folders from OneDrive/SharePoint
+- [x] 6. Export shared files and folders from OneDrive/SharePoint
 
-- [ ] 7. Find full company data (all files, particularly for US owned data) to export to the shared drive. This is a legal requirement as all data (owned by all users) is owned by this person. It should be scripted.
+- [x] 7. Find full company data (all files, particularly for US owned data) to export to the shared drive. This is a legal requirement as all data (owned by all users) is owned by this person. It should be scripted.
 
-- [ ] 8. Backup Desktop and Documents folders
+- [x] 8. Backup Desktop and Documents folders
 
 ## Mac Device Preparation
 
