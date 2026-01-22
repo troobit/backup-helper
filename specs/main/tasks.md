@@ -36,17 +36,17 @@ references:
 
 ## Mac Device Preparation
 
-- [ ] 9. Enable Remote Login (SSH) on target Mac
+- [x] 9. Enable Remote Login (SSH) on target Mac
 
-- [ ] 10. Enable Screen Sharing on target Mac
+- [x] 10. Enable Screen Sharing on target Mac
 
-- [ ] 11. Configure firewall for remote access
+- [x] 11. Configure firewall for remote access
 
-- [ ] 12. Create local admin account for tech support access
+- [x] 12. Create local admin account for tech support access
 
-- [ ] 13. Install Homebrew via newmac.sh script
+- [x] 13. Install Homebrew via newmac.sh script
 
-- [ ] 14. Install AnyDesk on Mac for reverse support if needed
+- [x] 14. Install AnyDesk on Mac for reverse support if needed
 
 ## Network File Transfer
 
