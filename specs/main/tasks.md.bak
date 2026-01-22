@@ -1,0 +1,79 @@
+---
+references:
+    - requirements.md
+---
+# Windows to Mac Migration & IP Backup
+
+## Remote Access Setup
+
+- [ ] 1. Create AnyDesk installation script for PowerShell if possible
+  - [ ] 1.1. Write download instructions (anydesk.com/download)
+  - [ ] 1.2. Show user how to install
+
+## Microsoft 365 Data Export
+
+- [ ] 5. Export Outlook email history to PST file
+  - [ ] 5.1. Document Classic Outlook PST export (File > Export)
+  - [ ] 5.2. Document disabling Cached Exchange Mode for full history
+  - [ ] 5.3. Include calendar export in PST
+
+- [ ] 6. Export Teams chat history for audit
+  - [ ] 6.1. Define exactly what permissions needed (Purview etc) to collect data. Work assuming you can collect as much as is possible
+  - [ ] 6.2. Document Microsoft Purview eDiscovery export (admin method)
+  - [ ] 6.3. Document Content Search for 1:1 and group chats
+  - [ ] 6.4. Note: Teams Chat Exporter browser extension as fallback
+- [ ] 7. Export Teams channels data (if applicable)
+- [ ] 8. Download all OneDrive files to local folder
+  - [ ] 8.1. Document OneDrive sync client 'Download all files' method
+- [ ] 9. Export shared files and folders from OneDrive/SharePoint
+- [ ] 10. Find full company data (all files, particularly for US owned data) to export to the shared drive. This is a legal requirement as all data (owned by all users) is owned by this person. It should be scripted.
+- [ ] 11. Backup Desktop and Documents folders
+
+## Mac Device Preparation
+
+- [ ] 11. Enable Remote Login (SSH) on target Mac
+
+- [ ] 12. Enable Screen Sharing on target Mac
+
+- [ ] 13. Configure firewall for remote access
+
+- [ ] 14. Create local admin account for tech support access
+
+- [ ] 15. Install Homebrew via newmac.sh script
+
+- [ ] 16. Install AnyDesk on Mac for reverse support if needed
+
+## Network File Transfer
+
+- [ ] 17. Enable Windows file sharing (SMB) for export folder
+  - [ ] 17.1. Document Windows share setup (right-click > Properties > Sharing)
+  - [ ] 17.2. Document finding Windows IP address
+
+- [ ] 18. Create shared folder on Windows with all exported data
+
+- [ ] 19. Mount Windows SMB share from Mac
+  - [ ] 19.1. Create script for Mac SMB mount (mount_smbfs or Finder)
+
+- [ ] 20. Copy files from Windows share to Mac local storage
+
+- [ ] 21. Verify file integrity after transfer
+
+## Scripts and Documentation
+
+- [ ] 22. Create newmac.sh setup script
+  - [ ] 22.1. Include Homebrew installation
+  - [ ] 22.2. Include SSH/Screen Sharing enablement
+  - [ ] 22.3. Include AnyDesk installation via brew
+
+- [ ] 23. Create Windows backup script (PowerShell)
+  - [ ] 23.1. Export Outlook PST programmatically
+  - [ ] 23.2. Consolidate OneDrive, Desktop, Documents to export folder
+  - [ ] 23.3. Create Windows share automatically
+
+- [ ] 24. Create Mac file transfer script
+
+- [ ] 25. Host scripts on GitHub with raw download links
+  - [ ] 25.1. Provide wget/curl one-liner for script execution
+  - [ ] 25.2. Document GitHub raw URL format
+
+- [ ] 26. Create comprehensive step-by-step markdown guide
